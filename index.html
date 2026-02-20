@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Account Creation</title>
+</head>
+<body>
+    <div class="d-flex justify-content-center align-items-center" style="min-height: 100vh;">
+        <div class="card shadow p-4" style="width: 350px;">
+            <h2 class="text-center mb-4" style="font-weight: 600;">Create a Account</h2>
+            <div class="mb-3">
+                <label for="input1" class="form-label">Username</label>
+                <input type="text" id="input1" class="form-control" placeholder="Enter a username"/>
+            </div>
+            <div class="mb-3">
+                <label for="input2" class="form-label">Password</label>
+                <input type="password" id="input2" class="form-control" placeholder="Enter a password"/>
+            </div>
+            <button type="submit" class="btn btn-info w-100 mb-3" py-click="create_account">Create Account</button>
+            <div id="output1" class="text-center mt-3"></div>
+        </div>
+    </div>
+    <script type="py" src="main.py"></script>
+</body>
+</html>
